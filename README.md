@@ -73,3 +73,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2026-05-14
 - Validate the pagination cursor so the old behaviour stays reachable behind the same flag.
+
+### 2026-05-15
+- Rewrite the cold start so the two paths can no longer disagree.
