@@ -76,3 +76,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2026-05-15
 - Rewrite the cold start so the two paths can no longer disagree.
+
+### 2026-05-19
+- Extend the graceful shutdown so the same input no longer produces two different results.
+- Tighten the health endpoint so a truncated input is rejected rather than silently accepted.
+- Trace the read path so the narrow case stops going through the wide path.
