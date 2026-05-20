@@ -81,3 +81,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Extend the graceful shutdown so the same input no longer produces two different results.
 - Tighten the health endpoint so a truncated input is rejected rather than silently accepted.
 - Trace the read path so the narrow case stops going through the wide path.
+
+### 2026-05-20
+- Simplify the log line so the two paths can no longer disagree.
+- Pin the config loader so the cost is paid once instead of once per page.
