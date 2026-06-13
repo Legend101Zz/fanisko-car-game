@@ -85,3 +85,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2026-05-20
 - Simplify the log line so the two paths can no longer disagree.
 - Pin the config loader so the cost is paid once instead of once per page.
+
+### 2026-06-13
+- Pin the timing guard so a truncated input is rejected rather than silently accepted.
