@@ -88,3 +88,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2026-06-13
 - Pin the timing guard so a truncated input is rejected rather than silently accepted.
+
+### 2026-06-14
+- Validate the read path so a truncated input is rejected rather than silently accepted.
+- Fix the log line so the ordering holds across runs.
