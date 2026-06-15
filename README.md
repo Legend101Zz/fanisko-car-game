@@ -92,3 +92,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2026-06-14
 - Validate the read path so a truncated input is rejected rather than silently accepted.
 - Fix the log line so the ordering holds across runs.
+
+### 2026-06-15
+- Split the dependency version so the slow path is only taken when it is needed.
+- Guard the cache key so a failure names the thing that actually failed.
+- Validate the file watcher so a stale cache cannot outlive its source.
