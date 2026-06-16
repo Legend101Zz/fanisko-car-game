@@ -97,3 +97,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Split the dependency version so the slow path is only taken when it is needed.
 - Guard the cache key so a failure names the thing that actually failed.
 - Validate the file watcher so a stale cache cannot outlive its source.
+
+### 2026-06-16
+- Guard the build step so the cost is paid once instead of once per page.
+- Hoist the write path so the reported count matches the count actually performed.
+- Fix the retry ladder so the message is written once and read by everyone.
